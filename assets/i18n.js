@@ -166,7 +166,7 @@
   "自 2026 年第四届起，活动正式更名为「国际计算智能团队圣诞会议」（The 4th International Christmas Conference for Computational Intelligence Group, ICIG 2026），以与课题组在计算智能与智能教育方向的研究定位相称。名称变了，规矩没变：不讲论文、不排议程，只负责把一整年没坐在一起吃过的饭补上。": "Starting with the fourth edition in 2026, the event was officially renamed the \"International Christmas Conference for Computational Intelligence Group\" (ICIG 2026), to match the group's research positioning in computational intelligence and intelligent education. The name changed; the rules did not: no paper presentations, no agenda, just making up for all the meals we did not share over the past year.",
   "一场每年平安夜举办的课题组聚餐：不讲论文、不排议程，只负责把一整年没坐在一起吃过的饭补上。自 2023 年首届起，已连续举办三届，2026 年为第四届。": "An annual group dinner on Christmas Eve: no papers, no agenda, just making up for all the meals we did not share over the year. Held every year since the first edition in 2023, with 2026 as the fourth.",
   "2023 年 12 月 24 日，课题组在港澳花园办了第一顿平安夜饭，没有议程、没有 PPT，只有一桌菜和 11 个人。此后 2024、2025 两届沿用「BIMK 博士吃喝群平安夜晚会」之名，分别在港澳花园与龙湖翠湖一号举办，人数从 8 人到 16 人，一次也没断过。": "On December 24, 2023, the group held its first Christmas Eve dinner at Gangao Garden — no agenda, no slides, just one table of food and 11 people. The 2024 and 2025 editions kept the name \"BIMK PhD Food & Drink Group Christmas Eve Party\" and were held at Gangao Garden and Longhu Cuihu No. 1 respectively, growing from 8 to 16 people without a single break.",
-  "第四届平安夜晚会定于 2026 年 12 月 24 日（周四） 19:00 开席，由杨尚尚、胡梦岚、张亚杰组织承办，继续选址龙湖翠湖一号。这里毗邻翡翠湖，115 ㎡ 三室两厅，也是第三届的举办地。本届首次增设颁奖仪式与钻石赞助商席位，并同步进行组委会增选。": "The fourth Christmas Eve dinner is set for 19:00 on Thursday, December 24, 2026, organized by Shangshang Yang, Hu Menglan, and Zhang Yajie, and once again held at Longhu Cuihu No. 1. Adjacent to Emerald Lake, this 115 m² three-bedroom apartment was also the venue of the third edition. This year introduces an awards ceremony and diamond sponsor seats for the first time, alongside open nominations to the organizing committee.",
+  "第四届平安夜晚会定于 2026 年 12 月 24 日（周四） 19:00 开席，由杨尚尚、胡梦岚、张亚杰组织承办，继续选址龙湖翠湖一号。这里毗邻翡翠湖，115 ㎡ 三室两厅，也是第三届的举办地。本届首次增设颁奖仪式与钻石赞助商席位，并同步进行组委会增选。": "The fourth Christmas Eve dinner is set for 19:00 on Thursday, December 24, 2026, organized by Shangshang Yang, Menglan Hu, and Yajie Zhang, and once again held at Longhu Cuihu No. 1. Adjacent to Emerald Lake, this 115 m² three-bedroom apartment was also the venue of the third edition. This year introduces an awards ceremony and diamond sponsor seats for the first time, alongside open nominations to the organizing committee.",
   "现开放组委会增选，组内成员均可报名。入选者参与下一年度晚会的场地、菜单与流程筹备，并在晚会现场走完以下流程。": "Nominations to the organizing committee are now open to all group members. Selected members will help prepare next year's venue, menu, and program, and complete the following process at the dinner.",
   "个人申请 → 一名委员提名推荐 → 现场报名投票": "Individual application → nomination by a committee member → on-site registration and vote",
   "个人申请": "Individual application",
@@ -241,7 +241,7 @@
   "晚会场地": "Venue",
   "场地与菜单": "Venue and Menu",
   "场地信息": "Venue Information",
-  "晚会现场": "At the Dinner",
+  "晚会现场": "On-site Photos",
   "晚会议程": "Program",
   "概览": "Overview",
   "浏览": "Views",
@@ -276,17 +276,17 @@
   "待统计": "TBD",
   "2026 级博士生": "2026-cohort PhD student",
   "杨尚尚": "Shangshang Yang",
-  "胡梦岚": "Hu Menglan",
-  "张亚杰": "Zhang Yajie",
-  "杨尚尚、胡梦岚、张亚杰": "Shangshang Yang, Hu Menglan, Zhang Yajie",
-  "司朗春": "Si Langchun",
-  "张盼盼": "Zhang Panpan",
-  "彭媛媛": "Peng Yuanyuan",
-  "李真真": "Li Zhenzhen",
+  "胡梦岚": "Menglan Hu",
+  "张亚杰": "Yajie Zhang",
+  "杨尚尚、胡梦岚、张亚杰": "Shangshang Yang, Menglan Hu, Yajie Zhang",
+  "司朗春": "Langchun Si",
+  "张盼盼": "Panpan Zhang",
+  "彭媛媛": "Yuanyuan Peng",
+  "李真真": "Zhenzhen Li",
   "李静": "Jing Li",
-  "江浩": "Jiang Hao",
-  "田野": "Tian Ye",
-  "盛子默": "Sheng Zimo",
+  "江浩": "Hao Jiang",
+  "田野": "Ye Tian",
+  "盛子默": "Zimo Sheng",
   "著名企业家、智能座舱开发者": "Renowned entrepreneur and intelligent-cockpit developer",
   "著名教育家、美食家、摄影家": "Renowned educator, gastronome, and photographer",
   "知名美妆博主 · 资深买手": "Well-known beauty blogger · senior buyer",
@@ -471,8 +471,101 @@
   "，例如": ", e.g.",
   "（周四）": "(Thu)",
   "（周三）": "(Wed)",
-  "（周六）": "(Sat)"
+  "（周六）": "(Sat)",
+  "BIMK · 博士吃喝群 · 第三届": "BIMK · PhD Food & Drink Group · 3rd Edition",
+  "博士吃喝群平安夜晚会": "BIMK PhD Food & Drink Group Christmas Eve Party",
+  "第三届 · 龙湖翠湖一号 · 16 人": "3rd Edition · Longhu Cuihu No. 1 · 16 people",
+  "翡翠湖畔 · 115 ㎡ 三室两厅": "By Emerald Lake · 115 m², three bedrooms and a living room",
+  "创历史新高（前两届 11 / 8 人）": "A record high (11 / 8 people in the first two editions)",
+  "第三届由组委会常委（候）杨尚尚承办，首次把晚会搬到住宅场地：115 ㎡ 三室两厅、翡翠湖畔，参会人数 16 人，创下历届新高。这一届也确立了晚会的固定环节——历史上的晚会、组织人员、场地与食谱统计、下届展望与组委会增选。": "The third edition was hosted by Shangshang Yang, acting member of the organizing committee standing committee, and was the first to move the dinner into a private residence: a 115 m², three-bedroom apartment by Emerald Lake. With 16 attendees, it set a new record. This edition also established the regular segments of the dinner — a retrospective of past dinners, introductions of the organizing team, venue and menu statistics, and the outlook and committee nominations for the next edition.",
+  "晚会时间": "Date",
+  "承办": "Hosted by",
+  "组委会常委（候）": "Acting standing committee member",
+  "参会人数": "Attendance",
+  "历届最高": "Highest attendance yet",
+  "龙湖翠湖一号 · 园区鸟瞰": "Longhu Cuihu No. 1 · aerial view of the complex",
+  "115 ㎡ 户型图": "115 m² floor plan",
+  "大合影": "Group photo",
+  "举杯": "A toast",
+  "餐前准备": "Preparations before dinner",
+  "第三人称视角": "A third-person perspective",
+  "2023 首届 → 2025 第三届": "2023 inaugural edition → 2025 third edition",
+  "晚会组织人员": "Organizing team",
+  "常委与组委会介绍": "Introducing the standing committee and organizers",
+  "本次晚会场地介绍": "Venue introduction",
+  "参会人员统计": "Attendance statistics",
+  "16 人，年龄 / 婚恋 / 行业分布": "16 people, by age / relationship status / industry",
+  "晚会食谱统计": "Menu statistics",
+  "肉类、水果、甜点、主食与饮品": "Meat, fruit, desserts, staples, and drinks",
+  "下届晚会展望 & 组委会增选": "Outlook for next year & committee nominations",
+  "2026 目标与增选流程": "Goals for 2026 and the nomination process",
+  "组委会常委（候）· 第三届承办": "Acting standing committee member · host of the third edition",
+  "现场增选申请人": "On-site Nomination Candidates",
+  "第三届晚会现场介绍，由组委会讨论投票": "Introduced at the third dinner and voted on by the organizing committee",
+  "知名美妆博主、资深买手": "Well-known beauty influencer and seasoned buyer",
+  "躺平达人、摸鱼达人": "A master of \"lying flat\" and an expert at slacking off",
+  "四通一达重要战略合作伙伴": "Key strategic partner of the major express-delivery companies",
+  "年龄结构": "Age distribution",
+  "（人）": " (people)",
+  "95 后": "Born after 1995",
+  "90 后": "Born in the 1990s",
+  "80 后": "Born in the 1980s",
+  "婚恋状况": "Relationship status",
+  "已婚": "Married",
+  "未婚": "Unmarried",
+  "单身": "Single",
+  "行业分布": "Industry distribution",
+  "学术界": "Academia",
+  "工商界": "Business & commerce",
+  "企业界": "Corporate sector",
+  "本届菜单": "Menu for This Edition",
+  "肉类": "Meat",
+  "烤鸡、鸡翅、羊（腿）肉、牛肉": "Roast chicken, chicken wings, lamb (leg), beef",
+  "水果": "Fruit",
+  "香蕉、草莓、菠萝蜜": "Bananas, strawberries, jackfruit",
+  "甜点": "Desserts",
+  "蛋挞、蜂蜜蛋糕、泡芙": "Egg tarts, honey cake, cream puffs",
+  "主食": "Staples",
+  "披萨、薯条": "Pizza, French fries",
+  "酒精饮品": "Alcoholic drinks",
+  "喜力啤酒、黄河之水、威士忌": "Heineken, \"Yellow River Water\", and whisky",
+  "汽水 / 果汁": "Soft drinks / Juice",
+  "可乐、雪碧、芬达；NFC 橙汁、青柠汁": "Coca-Cola, Sprite, Fanta; NFC orange juice, lime juice",
+  "BIMK · 博士吃喝群 · 第二届": "BIMK · PhD Food & Drink Group · 2nd Edition",
+  "港澳花园": "Gangao Garden",
+  "第二届 · 港澳花园 · 8 人": "2nd Edition · Gangao Garden · 8 people",
+  "与首届同一场地": "Same venue as the inaugural edition",
+  "小规模、熟人局": "A small gathering of close friends",
+  "第二届平安夜晚会于 2024 年 12 月 24 日仍在港澳花园举办，由田野（教授）与彭媛媛（田彭氏）继续操办。这一届人数不多，8 个人围着一张桌子吃到很晚，也因此定下了「人少也要办」的规矩。": "The second Christmas Eve dinner was again held at Gangao Garden on December 24, 2024, organized once more by Ye Tian (professor) and Yuanyuan Peng (affectionately known as \"Mrs. Tian-Peng\"). Only eight people sat around one table and ate late into the night — and that is how the rule \"hold it anyway, however few of us there are\" was born.",
+  "同首届": "Same as the inaugural edition",
+  "历届最少，但没断": "Smallest turnout yet, but the streak continued",
+  "现场": "On-site Photos",
+  "憔悴的田彭氏和开心的大家": "A weary \"Mrs. Tian-Peng\" and everyone in high spirits",
+  "正在开花的小甜心": "Our little sweetheart in bloom",
+  "创办者 & General Chairs": "Founders & General Chairs",
+  "田彭氏": "\"Mrs. Tian-Peng\"",
+  "BIMK · 博士吃喝群 · 首届": "BIMK · PhD Food & Drink Group · Inaugural Edition",
+  "首届 · 港澳花园 · 11 人": "Inaugural Edition · Gangao Garden · 11 people",
+  "首届举办地": "Venue of the inaugural edition",
+  "首届规模": "Inaugural turnout",
+  "博士吃喝群平安夜晚会首次于 2023 年 12 月 24 日在港澳花园举办，由田野（教授）与彭媛媛（田彭氏）发起。第一届没有议程、没有 PPT，只有一桌菜和 11 个人——后来的「晚会历史」环节，讲的就是这一天。": "The BIMK PhD Food & Drink Group Christmas Eve Party was first held at Gangao Garden on December 24, 2023, initiated by Ye Tian (professor) and Yuanyuan Peng (affectionately known as \"Mrs. Tian-Peng\"). The inaugural edition had no agenda and no slides — just one table of food and 11 people. That is the day the later \"History of the Dinner\" segment is all about.",
+  "首届举办": "Inaugural dinner",
+  "发起人": "Initiated by",
+  "田野、彭媛媛": "Ye Tian, Yuanyuan Peng",
+  "起点": "Where it all began",
+  "首届现场 · 围桌的一顿": "Inaugural edition · a meal around one table",
+  "首届现场 · Merry Christmas": "Inaugural edition · Merry Christmas",
+  "点赞这张照片": "Like this photo"
 };
+
+  /* A few legacy English labels in data/conference.js disagree with the
+     translated headings. Normalize them in English mode only; Chinese mode
+     keeps the original data untouched. */
+  var EN_FIX = {
+    'The 3rd BIMK PhD Student Food & Wine Group Christmas Eve Banquet': 'The 3rd BIMK PhD Food & Drink Group Christmas Eve Party',
+    'The 2nd BIMK PhD Student Food & Wine Group Christmas Eve Banquet': 'The 2nd BIMK PhD Food & Drink Group Christmas Eve Party',
+    'The 1st BIMK PhD Student Food & Wine Group Christmas Eve Banquet': 'The 1st BIMK PhD Food & Drink Group Christmas Eve Party'
+  };
 
   /* Templated strings whose numbers change over time. */
   var RULES = [
@@ -1203,7 +1296,11 @@
 
   function doTextNode(n) {
     if (!n.nodeValue) return;
-    if (lang === 'en' && !/[\u4e00-\u9fff]/.test(n.nodeValue)) return;
+    if (lang === 'en' && !/[\u4e00-\u9fff]/.test(n.nodeValue)) {
+      var raw = n.nodeValue, fx = EN_FIX[raw.trim()];
+      if (fx != null) n.nodeValue = raw.match(/^\s*/)[0] + fx + raw.match(/\s*$/)[0];
+      return;
+    }
     var p = n.parentNode;
     if (p && SKIP[p.nodeName]) return;
     if (lang === 'en') {
@@ -1332,7 +1429,9 @@
       'html[data-lang="en"] .type-en,html[data-lang="en"] .nh-en,' +
       'html[data-lang="en"] .spd-en,html[data-lang="en"] .cf-prog-en,' +
       'html[data-lang="en"] .cf-cgroup-head > span,' +
-      'html[data-lang="en"] .cf-sp-tier-head > span{display:none !important}';
+      'html[data-lang="en"] .cf-sp-tier-head > span,' +
+      'html[data-lang="en"] .cf-sp-name-en,' +
+      'html[data-lang="en"] .cf-comm-t > span{display:none !important}';
     document.head.appendChild(s);
   }
 
