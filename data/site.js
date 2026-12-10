@@ -4,6 +4,7 @@ window.ML_DATA.site = {
   "name_zh": "MamboLab 人工智能研究组",
   "tagline": "演化优化 · 自动机器学习 · 智慧教育",
   "description": "MamboLab 研究智能如何被自动设计。我们以演化优化为主线，把自动机器学习、教育数据挖掘、大模型与智能体的技术接进搜索与优化的闭环 —— 从网络结构与算法配置的自动搜索，到在语义空间里直接生成更好的优化算子。",
+  "name_origin": "名字即研究主线：用机器学习增强元启发式与演化优化，让「优化」本身成为可学习的对象；研究覆盖演化计算、神经架构搜索与可信智能教育，成果开源在 GitHub。此处的英文全称与研究方向说明，与杨尚尚老师个人主页的 Mambo Research Group 条目一致。",
   "affiliation": "",
   "email": "yangshang0308@gmail.com",
   "github": "https://github.com/MamboAILab",
