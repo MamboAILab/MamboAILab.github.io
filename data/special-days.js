@@ -137,7 +137,7 @@ window.ML_DATA.special_days = {
               "type": "meat",
               "name": "肉食日",
               "theme": "卤味 + 炸货 + 饮料",
-              "date": "2026-12-12",
+              "date": "2026-12-30",
               "time": "10:00–12:00",
               "place": "材料科学大楼A",
               "note": "卤味拼盘 + 炸货 + 饮料",

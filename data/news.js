@@ -12,8 +12,8 @@ window.ML_DATA.news = {
       "link": "publications.html"
     },
     {
-      "date": "2026-12-12",
-      "text": "下一次 Special Day「肉食日」定档 12 月 12 日（周六）10:00–12:00，材料科学大楼A，主题：卤味 + 炸货 + 饮料。",
+      "date": "2026-12-30",
+      "text": "下一次 Special Day「肉食日」定档 12 月 30 日（周三）10:00–12:00，材料科学大楼A，主题：卤味 + 炸货 + 饮料。",
       "link": "special-days.html"
     },
     {
