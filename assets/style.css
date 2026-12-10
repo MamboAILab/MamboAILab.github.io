@@ -325,19 +325,76 @@ body.has-hero .nav.is-top .nav-links > a.icon-btn:hover { color: #fff; backgroun
 }
 .page-head p { color: var(--fg-soft); margin: 0; font-size: 15px; max-width: 48em; }
 
-/* ---------- 新闻列表 ---------- */
-.news { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.news li {
-  display: flex; gap: 22px; padding: 15px 0; border-bottom: 1px solid var(--line);
-  align-items: baseline;
+/* ---------- 新闻卡片：分类图标 + 徽章 + 常规正文 + 局部强调 ---------- */
+.news { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.news-card {
+  --n-c: var(--accent);
+  position: relative;
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 15px 16px 15px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  transition: border-color .18s var(--ease), box-shadow .18s var(--ease), transform .18s var(--ease);
 }
-.news .date {
-  font-size: 13px; color: var(--faint); font-variant-numeric: tabular-nums; flex: 0 0 86px;
+.news-card::before {
+  content: ''; position: absolute; left: 0; top: 13px; bottom: 13px;
+  width: 3px; border-radius: 0 3px 3px 0; background: var(--n-c);
 }
-.news .text { font-size: 15px; color: var(--fg-soft); }
+.news-card:hover {
+  border-color: color-mix(in srgb, var(--n-c) 38%, var(--line));
+  box-shadow: var(--shadow); transform: translateY(-1px);
+}
+/* 四类不同主色，图标 / 徽章 / 左侧色条 / 期刊名随之变化 */
+.n-paper      { --n-c: #1d4ed8; }
+.n-event      { --n-c: #c2560a; }
+.n-conference { --n-c: #7c3aed; }
+.n-site       { --n-c: #0d8f7f; }
+html[data-theme="dark"] .n-paper      { --n-c: #8fb0ff; }
+html[data-theme="dark"] .n-event      { --n-c: #f2a65a; }
+html[data-theme="dark"] .n-conference { --n-c: #b79cf5; }
+html[data-theme="dark"] .n-site       { --n-c: #5ed3c4; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .n-paper      { --n-c: #8fb0ff; }
+  html:not([data-theme="light"]) .n-event      { --n-c: #f2a65a; }
+  html:not([data-theme="light"]) .n-conference { --n-c: #b79cf5; }
+  html:not([data-theme="light"]) .n-site       { --n-c: #5ed3c4; }
+}
+
+.n-icon {
+  flex: 0 0 38px; width: 38px; height: 38px; border-radius: 11px;
+  display: grid; place-items: center; font-size: 19px; line-height: 1;
+  background: var(--pill);
+  background: color-mix(in srgb, var(--n-c) 11%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--n-c) 22%, var(--bg));
+}
+.n-main { flex: 1; min-width: 0; }
+.n-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; }
+.n-badge {
+  font-size: 11px; font-weight: 700; letter-spacing: .03em;
+  color: var(--n-c); padding: 2px 9px; border-radius: 999px;
+  background: var(--pill);
+  background: color-mix(in srgb, var(--n-c) 11%, var(--bg));
+}
+.n-date { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.n-text { margin: 0; font-size: 14.5px; line-height: 1.72; color: var(--fg-soft); }
+.n-em { color: var(--fg); font-weight: 650; }   /* 论文标题 / 活动名 */
+.n-kw { color: var(--n-c); font-weight: 650; }  /* 期刊 / 会议名 */
+.n-go {
+  flex: 0 0 auto; align-self: center; display: inline-flex; align-items: center; gap: 4px;
+  font-size: 12.5px; font-weight: 600; color: var(--n-c);
+  white-space: nowrap; padding: 5px 8px; border-radius: 8px;
+}
+.n-go:hover { background: color-mix(in srgb, var(--n-c) 10%, var(--bg)); text-decoration: none; }
+.n-go svg { transition: transform .18s var(--ease); }
+.n-go:hover svg { transform: translateX(2px); }
+.news-empty { list-style: none; color: var(--faint); font-size: 14px; padding: 12px 0; }
+
 @media (max-width: 560px) {
-  .news li { flex-direction: column; gap: 3px; }
-  .news .date { flex: none; }
+  .news-card { gap: 11px; padding: 13px 12px 13px 15px; flex-wrap: wrap; }
+  .n-icon { flex-basis: 34px; width: 34px; height: 34px; font-size: 17px; }
+  .n-text { font-size: 14px; }
+  .n-go { margin-left: 45px; padding-left: 0; }
 }
 
 /* ---------- 研究方向 ---------- */

@@ -75,22 +75,83 @@
     });
   }
 
-  /* ---------- 新闻 ---------- */
+  /* ---------- 新闻 ----------
+     一条动态不再是「整句包进 <a> 的蓝字」，而是：分类图标 + 类别徽章 + 日期 +
+     常规深色正文（论文标题 / 期刊 / 活动名局部加粗）+ 尾部小链接。
+     分类由链接与内容自动判定，后台新增动态时仍只需填 日期 / 内容 / 链接。 */
   function fmtDate(s) {
     if (!s) return '';
     return String(s).replace(/-/g, '.');
   }
+
+  var NEWS_KINDS = {
+    paper:      { icon: '📄', badge: '论文录用' },
+    event:      { icon: '🍽️', badge: '特色活动' },
+    conference: { icon: '🎄', badge: '学术会议' },
+    site:       { icon: '✨', badge: '站点动态' }
+  };
+
+  /* 英文正文与中文原文一一对应；英文模式下由 i18n.js 的 data-i18n-en 覆盖，
+     这样富文本被拆成多个节点时仍能给出完整、准确的英文句子。 */
+  var NEWS_EN = {
+    '课题组论文 "Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach" 被 IEEE Transactions on Computational Social Systems（TCSS）接收。': 'Our paper "Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach" has been accepted by IEEE Transactions on Computational Social Systems (TCSS).',
+    '课题组论文 "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education" 被 IEEE Transactions on Artificial Intelligence（TAI）接收。': 'Our paper "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education" has been accepted by IEEE Transactions on Artificial Intelligence (TAI).',
+    '下一次 Special Day「肉食日」定档 12 月 30 日（周三）10:00–12:00，材料科学大楼A，主题：卤味 + 炸货 + 饮料。': 'The next Special Day, Meat Day, is scheduled for Wednesday, December 30, 10:00–12:00 at the Materials Science Building A. Theme: braised dishes, fried food and drinks.',
+    '第四届国际计算智能团队圣诞会议（ICIG 2026）定档 2026 年 12 月 24 日，场地申报与组委会增选同步开放。': 'The 4th International Christmas Conference for Computational Intelligence Group (ICIG 2026) is set for December 24, 2026; venue applications and organizing-committee nominations are now open.',
+    '本学期第二次 Special Day「甜品日」举办，主题詹记，10:00–12:00 于材料科学大楼A。': 'Our second Special Day of the semester, Dessert Day (Zhan Ji), was held 10:00–12:00 at the Materials Science Building A.',
+    'MamboLab 课题组主页上线，欢迎关注我们的研究与动态。': 'The MamboLab group website is now live — follow our research and news.',
+    '本学期第一次 Special Day「奶茶日」举办，主题卡旺卡，10:00–12:00 于 xxx科学大楼 A601。': 'Our first Special Day of the semester, Milk Tea Day (Chagee), was held 10:00–12:00 at xxx Science Building A601.'
+  };
+
+  function newsKind(n) {
+    var t = n.text || '', l = n.link || '';
+    if (l === 'publications.html' || /接收|录用|发表/.test(t)) return 'paper';
+    if (l === 'conference.html' || /ICIG|圣诞会议|学术会议/.test(t)) return 'conference';
+    if (l === 'special-days.html' || /Special Day/.test(t)) return 'event';
+    return 'site';
+  }
+
+  /* 局部强调：引号内论文标题、「」内活动名、期刊 / 会议名、站点名。
+     其余文字保持常规字色，不再整条变蓝。 */
+  function newsRich(text) {
+    var s = esc(text);
+    /* 引号 / 书名号要跟着标题一起加粗，不能吃掉 */
+    s = s.replace(/(&quot;[^&]+?&quot;)/g, '<strong class="n-em">$1</strong>');
+    s = s.replace(/(「[^」]+」)/g, '<strong class="n-em">$1</strong>');
+    s = s.replace(/((?:IEEE|ACM) [A-Za-z][A-Za-z ]*?(?:（[^）]+）|\([^)]+\)))/g, '<strong class="n-kw">$1</strong>');
+    s = s.replace(/(（ICIG \d{4}）|\(ICIG \d{4}\))/g, '<strong class="n-kw">$1</strong>');
+    s = s.replace(/(国际计算智能团队圣诞会议|International Christmas Conference for Computational Intelligence Group)/g, '<strong class="n-em">$1</strong>');
+    s = s.replace(/(Milk Tea Day|Dessert Day|Coffee Day|Meat Day|Nut Day|Snack Day)/g, '<strong class="n-em">$1</strong>');
+    s = s.replace(/(MamboLab 课题组主页|The MamboLab group website)/g, '<strong class="n-em">$1</strong>');
+    return s;
+  }
+
   function renderNews(el, limit) {
     if (!el || !D.news) return;
     var items = (D.news.items || []).slice().sort(function (a, b) {
       return (b.date || '').localeCompare(a.date || '');
     });
     if (limit) items = items.slice(0, limit);
-    if (!items.length) { el.innerHTML = '<li><span class="text">暂无动态</span></li>'; return; }
+    if (!items.length) { el.innerHTML = '<li class="news-empty">暂无动态</li>'; return; }
     el.innerHTML = items.map(function (n) {
-      var text = esc(n.text);
-      if (n.link) text = '<a href="' + esc(n.link) + '" target="_blank" rel="noopener">' + text + '</a>';
-      return '<li><span class="date">' + fmtDate(n.date) + '</span><span class="text">' + text + '</span></li>';
+      var kind = newsKind(n), k = NEWS_KINDS[kind];
+      var zh = newsRich(n.text || '');
+      var en = NEWS_EN[n.text] ? newsRich(NEWS_EN[n.text]) : '';
+      var ov = en ? ' data-i18n-en="' + esc(en) + '"' : '';
+      var go = n.link
+        ? '<a class="n-go" href="' + esc(n.link) + '" aria-label="查看详情">' +
+            '<span class="n-go-t">查看</span>' +
+            '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"/></svg>' +
+          '</a>'
+        : '';
+      return '<li class="news-card n-' + kind + '">' +
+        '<span class="n-icon" aria-hidden="true">' + k.icon + '</span>' +
+        '<div class="n-main">' +
+          '<div class="n-meta"><span class="n-badge">' + k.badge + '</span>' +
+          '<time class="n-date">' + fmtDate(n.date) + '</time></div>' +
+          '<p class="n-text"' + ov + '>' + zh + '</p>' +
+        '</div>' + go +
+      '</li>';
     }).join('');
   }
 

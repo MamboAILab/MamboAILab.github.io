@@ -13,6 +13,12 @@
   document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'zh-CN');
 
   var EXACT = {
+  "论文录用": "Paper Accepted",
+  "特色活动": "Special Day",
+  "学术会议": "Conference",
+  "站点动态": "Site Update",
+  "查看": "View",
+  "查看详情": "View details",
   "管理": "Admin",
   "切换深浅色": "Toggle dark / light mode",
   "展开 Conference 活动列表": "Expand the conference event list",
@@ -1313,9 +1319,12 @@
     s.textContent =
       'html[data-i18n-pending] body{visibility:hidden}' +
       '.lang-btn{margin-left:8px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;' +
-      'background:transparent;color:var(--fg);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;' +
+      'background:transparent;color:var(--fg-soft);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;' +
       'letter-spacing:.02em;white-space:nowrap}' +
       '.lang-btn:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}' +
+      /* On the dark hero the nav text turns white; keep the switcher legible too. */
+      'body.has-hero .nav.is-top .lang-btn{border-color:rgba(255,255,255,.34);color:var(--nav-fg)}' +
+      'body.has-hero .nav.is-top .lang-btn:hover{background:rgba(255,255,255,.16);border-color:#fff;color:#fff}' +
       '.nav-links .lang-btn{align-self:center}' +
       /* The Chinese source shows a Chinese title plus a small English kicker.
          In English mode the translated title already is that English label,
