@@ -15,6 +15,18 @@ window.ML_DATA.publications = {
       "links": {}
     },
     {
+      "id": "yang2026emtnascd",
+      "type": "journal",
+      "title": "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education",
+      "authors": "Shangshang Yang, Linrui Qin, Cheng Zhen, Haiping Ma, Ye Tian, Ying Bi, Ran Cheng, Xingyi Zhang",
+      "venue": "IEEE Transactions on Artificial Intelligence",
+      "abbr": "TAI",
+      "year": 2026,
+      "award": null,
+      "selected": false,
+      "links": {}
+    },
+    {
       "id": "yang2026fedcd",
       "type": "journal",
       "title": "FedCD: A Fairness-aware Federated Cognitive Diagnosis Framework",

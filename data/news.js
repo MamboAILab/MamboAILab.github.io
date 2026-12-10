@@ -3,7 +3,7 @@ window.ML_DATA.news = {
   "items": [
     {
       "date": "2026-12-07",
-      "text": "课题组论文 \"Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach\" 被 IEEE Transactions on Computational Social Systems（TCSS）接收，杨尚尚老师为通讯作者。",
+      "text": "课题组论文 \"Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach\" 被 IEEE Transactions on Computational Social Systems（TCSS）接收。",
       "link": "publications.html"
     },
     {
