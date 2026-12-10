@@ -1,7 +1,19 @@
 window.ML_DATA = window.ML_DATA || {};
 window.ML_DATA.publications = {
-  "updated": "2026-11-01",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "id": "wang2026robustkt",
+      "type": "journal",
+      "title": "Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach",
+      "authors": "Ziwen Wang, Shangshang Yang*, Xiaoshan Yu, Haiping Ma, Xingyi Zhang",
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "abbr": "TCSS",
+      "year": 2026,
+      "award": null,
+      "selected": false,
+      "links": {}
+    },
     {
       "id": "yang2026fedcd",
       "type": "journal",

@@ -2,6 +2,11 @@ window.ML_DATA = window.ML_DATA || {};
 window.ML_DATA.news = {
   "items": [
     {
+      "date": "2026-12-07",
+      "text": "课题组论文 \"Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach\" 被 IEEE Transactions on Computational Social Systems（TCSS）接收，杨尚尚老师为通讯作者。",
+      "link": "publications.html"
+    },
+    {
       "date": "2026-11-26",
       "text": "课题组论文 \"Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education\" 被 IEEE Transactions on Artificial Intelligence（TAI）接收。",
       "link": "publications.html"
