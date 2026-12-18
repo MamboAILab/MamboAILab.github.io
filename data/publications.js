@@ -1,7 +1,19 @@
 window.ML_DATA = window.ML_DATA || {};
 window.ML_DATA.publications = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "yang2027privileged",
+      "type": "conference",
+      "title": "Privileged Guidance for Learning Fitness Landscape Representations from Limited Observations",
+      "authors": "Shangshang Yang, Yongkang Liu, Jing Li, Ziwen Wang, Zimo Sheng, Hao Jiang, Ye Tian*",
+      "venue": "International Conference on Learning Representations (ICLR 2027)",
+      "abbr": "ICLR",
+      "year": 2027,
+      "award": null,
+      "selected": false,
+      "links": {}
+    },
     {
       "id": "wang2026robustkt",
       "type": "journal",

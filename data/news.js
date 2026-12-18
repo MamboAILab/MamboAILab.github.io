@@ -2,6 +2,11 @@ window.ML_DATA = window.ML_DATA || {};
 window.ML_DATA.news = {
   "items": [
     {
+      "date": "2026-12-18",
+      "text": "课题组论文 \"Privileged Guidance for Learning Fitness Landscape Representations from Limited Observations\" 被 International Conference on Learning Representations（ICLR 2027）接收。",
+      "link": "publications.html"
+    },
+    {
       "date": "2026-12-07",
       "text": "课题组论文 \"Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach\" 被 IEEE Transactions on Computational Social Systems（TCSS）接收。",
       "link": "publications.html"

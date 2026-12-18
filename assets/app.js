@@ -94,6 +94,7 @@
   /* 英文正文与中文原文一一对应；英文模式下由 i18n.js 的 data-i18n-en 覆盖，
      这样富文本被拆成多个节点时仍能给出完整、准确的英文句子。 */
   var NEWS_EN = {
+    '课题组论文 "Privileged Guidance for Learning Fitness Landscape Representations from Limited Observations" 被 International Conference on Learning Representations（ICLR 2027）接收。': 'Our paper "Privileged Guidance for Learning Fitness Landscape Representations from Limited Observations" has been accepted by the International Conference on Learning Representations (ICLR 2027).',
     '课题组论文 "Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach" 被 IEEE Transactions on Computational Social Systems（TCSS）接收。': 'Our paper "Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach" has been accepted by IEEE Transactions on Computational Social Systems (TCSS).',
     '课题组论文 "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education" 被 IEEE Transactions on Artificial Intelligence（TAI）接收。': 'Our paper "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education" has been accepted by IEEE Transactions on Artificial Intelligence (TAI).',
     '下一次 Special Day「肉食日」定档 12 月 30 日（周三）10:00–12:00，材料科学大楼A，主题：卤味 + 炸货 + 饮料。': 'The next Special Day, Meat Day, is scheduled for Wednesday, December 30, 10:00–12:00 at the Materials Science Building A. Theme: braised dishes, fried food and drinks.',
